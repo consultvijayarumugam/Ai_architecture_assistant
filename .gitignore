@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+backend/venv/
+
+# Environment Variables
+.env
+backend/.env
+
+# Generated Data
+data/
+backend/data/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
